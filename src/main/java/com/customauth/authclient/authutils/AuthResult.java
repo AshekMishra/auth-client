@@ -1,4 +1,4 @@
-package com.custom_auth.auth_client.authutils;
+package com.customauth.authclient.authutils;
 
 import java.util.List;
 

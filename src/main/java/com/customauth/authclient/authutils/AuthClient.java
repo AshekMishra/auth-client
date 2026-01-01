@@ -1,8 +1,5 @@
-package com.custom_auth.auth_client.authutils;
-
-import java.util.List;
+package com.customauth.authclient.authutils;
 
 public interface AuthClient {
     AuthResult authenticate(String jwt);
 }
-

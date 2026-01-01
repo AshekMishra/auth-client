@@ -1,7 +1,7 @@
-package com.custom_auth.auth_client.authutils.authservices;
+package com.customauth.authclient.authutils.authservices;
 
-import com.custom_auth.auth_client.authutils.AuthClient;
-import com.custom_auth.auth_client.authutils.AuthResult;
+import com.customauth.authclient.authutils.AuthClient;
+import com.customauth.authclient.authutils.AuthResult;
 import com.nimbusds.jose.JWSAlgorithm;
 import com.nimbusds.jose.jwk.source.RemoteJWKSet;
 import com.nimbusds.jose.proc.JWSKeySelector;
